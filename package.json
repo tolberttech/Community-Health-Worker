@@ -1,0 +1,16 @@
+{
+  "name": "community-health-worker",
+  "version": "1.0.0",
+  "description": "Offline-first app for community health workers in Liberia",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "create-admin": "node --disable-warning=ExperimentalWarning server/create-admin.js",
+    "backup": "node --disable-warning=ExperimentalWarning server/backup.js",
+    "seed-demo": "node --disable-warning=ExperimentalWarning server/seed-demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "test:e2e": "node --disable-warning=ExperimentalWarning test/e2e.mjs"
+  }
+}
